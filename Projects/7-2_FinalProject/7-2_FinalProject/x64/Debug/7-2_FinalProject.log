@@ -1,0 +1,11 @@
+﻿  glad.c
+  Main.cpp
+  SceneManager.cpp
+  ShaderManager.cpp
+  Generating Code...
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  7-2_FinalProject.vcxproj -> C:\Users\pamfi\OneDrive\Desktop\CS330Content\7-2_FinalProject\x64\Debug\7-2_FinalProject.exe
+  
+  2025/08/16 00:42:22 ERROR 2 (0x00000002) Accessing Source Directory C:\Users\pamfi\OneDrive\Desktop\CS330Content\7-2_FinalProject\7-2_FinalProject\assets\
+  The system cannot find the file specified.
+  

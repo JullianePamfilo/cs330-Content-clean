@@ -1,0 +1,67 @@
+#include "Camera.h"
+#include <glm/gtc/matrix_transform.hpp>
+#include <glm/gtc/constants.hpp>
+#include <glm/gtx/rotate_vector.hpp>
+#include <glm/gtx/vector_angle.hpp>
+
+// Camera constructor with defaults
+Camera::Camera(glm::vec3 position)
+    : Front(glm::vec3(0.0f, 0.0f, -1.0f)),
+    MovementSpeed(5.0f),
+    MouseSensitivity(0.1f),
+    Zoom(45.0f),
+    Yaw(-90.0f),
+    Pitch(0.0f)
+{
+    Position = position;
+    WorldUp = glm::vec3(0.0f, 1.0f, 0.0f);
+    updateCameraVectors();
+}
+
+// Returns the view matrix using the camera's current position and direction
+glm::mat4 Camera::GetViewMatrix() {
+    return glm::lookAt(Position, Position + Front, Up);
+}
+
+// Moves the camera in the specified direction
+void Camera::ProcessKeyboard(Camera_Movement direction, float deltaTime) {
+    float velocity = MovementSpeed * deltaTime;
+    if (direction == FORWARD)  Position += Front * velocity;
+    if (direction == BACKWARD) Position -= Front * velocity;
+    if (direction == LEFT)     Position -= Right * velocity;
+    if (direction == RIGHT)    Position += Right * velocity;
+    if (direction == UP)       Position += WorldUp * velocity;
+    if (direction == DOWN)     Position -= WorldUp * velocity;
+}
+
+// Adjusts the camera orientation based on mouse movement
+void Camera::ProcessMouseMovement(float xoffset, float yoffset) {
+    xoffset *= MouseSensitivity;
+    yoffset *= MouseSensitivity;
+
+    Yaw += xoffset;
+    Pitch += yoffset;
+
+    if (Pitch > 89.0f)  Pitch = 89.0f;
+    if (Pitch < -89.0f) Pitch = -89.0f;
+
+    updateCameraVectors();
+}
+
+// Updates camera speed using mouse scroll
+void Camera::ProcessMouseScroll(float yoffset) {
+    MovementSpeed += yoffset;
+    if (MovementSpeed < 1.0f)  MovementSpeed = 1.0f;
+    if (MovementSpeed > 15.0f) MovementSpeed = 15.0f;
+}
+
+// Recalculates camera vectors after movement/rotation
+void Camera::updateCameraVectors() {
+    glm::vec3 front;
+    front.x = cos(glm::radians(Yaw)) * cos(glm::radians(Pitch));
+    front.y = sin(glm::radians(Pitch));
+    front.z = sin(glm::radians(Yaw)) * cos(glm::radians(Pitch));
+    Front = glm::normalize(front);
+    Right = glm::normalize(glm::cross(Front, WorldUp));
+    Up = glm::normalize(glm::cross(Right, Front));
+}

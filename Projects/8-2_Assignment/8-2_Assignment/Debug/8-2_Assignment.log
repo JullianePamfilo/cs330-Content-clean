@@ -1,0 +1,39 @@
+﻿  MainCode.cpp
+C:\Users\pamfi\OneDrive\Desktop\CS330Content\Utilities\linmath.h(64,1): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source/MainCode.cpp')
+  
+C:\Users\pamfi\OneDrive\Desktop\CS330Content\Utilities\linmath.h(65,1): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source/MainCode.cpp')
+  
+C:\Users\pamfi\OneDrive\Desktop\CS330Content\Utilities\linmath.h(66,1): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source/MainCode.cpp')
+  
+C:\Users\pamfi\OneDrive\Desktop\CS330Content\Utilities\linmath.h(344,17): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source/MainCode.cpp')
+  
+C:\Users\pamfi\OneDrive\Desktop\CS330Content\Utilities\linmath.h(597,18): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source/MainCode.cpp')
+  
+C:\Users\pamfi\OneDrive\Desktop\CS330Content\Utilities\linmath.h(604,18): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source/MainCode.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\minwindef.h(130,9): warning C4005: 'APIENTRY': macro redefinition
+  (compiling source file 'Source/MainCode.cpp')
+      C:\Users\pamfi\OneDrive\Desktop\CS330Content\Libraries\GLFW\include\GLFW\glfw3.h(123,11):
+      see previous definition of 'APIENTRY'
+  
+MainCode.obj : error LNK2019: unresolved external symbol _glfwInit referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwTerminate referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwWindowHint referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwCreateWindow referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwDestroyWindow referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwWindowShouldClose referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwSetWindowShouldClose referenced in function "void __cdecl processInput(struct GLFWwindow *)" (?processInput@@YAXPAUGLFWwindow@@@Z)
+MainCode.obj : error LNK2019: unresolved external symbol _glfwGetFramebufferSize referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwPollEvents referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwGetKey referenced in function "void __cdecl processInput(struct GLFWwindow *)" (?processInput@@YAXPAUGLFWwindow@@@Z)
+MainCode.obj : error LNK2019: unresolved external symbol _glfwMakeContextCurrent referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwSwapBuffers referenced in function _main
+MainCode.obj : error LNK2019: unresolved external symbol _glfwSwapInterval referenced in function _main
+..\..\Libraries\GLFW\lib-vc2022\glfw3.lib : warning LNK4272: library machine type 'x64' conflicts with target machine type 'x86'
+C:\Users\pamfi\OneDrive\Desktop\CS330Content\Projects\8-2_Assignment\Debug\8-2_Assignment.exe : fatal error LNK1120: 13 unresolved externals

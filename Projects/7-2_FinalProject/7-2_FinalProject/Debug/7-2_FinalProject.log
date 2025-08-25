@@ -1,0 +1,11 @@
+﻿  glad.c
+  Main.cpp
+  SceneManager.cpp
+  ShaderManager.cpp
+  Generating Code...
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  7-2_FinalProject.vcxproj -> C:\Users\pamfi\OneDrive\Desktop\CS330Content\7-2_FinalProject\Debug\7-2_FinalProject.exe
+  0 File(s) copied
+  File not found - assets
+C:\Program Files\Microsoft Visual Studio\2022\Preview\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: The command "xcopy "C:\Users\pamfi\OneDrive\Desktop\CS330Content\7-2_FinalProject\7-2_FinalProject\assets" "C:\Users\pamfi\OneDrive\Desktop\CS330Content\7-2_FinalProject\Debug\assets" /E /I /Y
+C:\Program Files\Microsoft Visual Studio\2022\Preview\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :VCEnd" exited with code 4.
