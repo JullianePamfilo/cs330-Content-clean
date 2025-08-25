@@ -1,0 +1,27 @@
+# VS/IDE caches
+.vs/
+.vscode/
+.DS_Store
+
+# Build output
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Big debug/linker artifacts
+*.ipch
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.idb
+*.iobj
+*.ipdb
+
+# Installers
+*.dmg
+*.pkg
